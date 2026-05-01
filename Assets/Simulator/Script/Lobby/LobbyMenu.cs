@@ -1,0 +1,38 @@
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+
+public class LobbyMenu : MonoBehaviour
+{
+    // Start is called before the first frame update
+    void Start()
+    {
+        
+    }
+
+    // Update is called once per frame
+    void Update()
+    {
+        
+    }
+
+    public void TrainingMenu()
+    {
+        GameObject trainingMenu = gameObject.transform.Find("Body").gameObject;
+    }
+
+    public void SimulationMenu()
+    {
+        Debug.Log("Simulation Menu");
+    }
+
+    public void ExitSimulator()
+    {
+        Application.Quit();
+        // EditorApplication.Exit(0); 
+        // Debug.Break();
+        #if UNITY_EDITOR
+        UnityEditor.EditorApplication.isPlaying = false;
+        #endif
+    }
+}
